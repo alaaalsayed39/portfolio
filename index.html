@@ -1,0 +1,1152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Alaa Nabih — Front End Developer portfolio. Clean, modern, responsive website with projects, experience, and contact details."
+    />
+    <title>Alaa Nabih | Front End Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <nav
+      class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav"
+      aria-label="Primary navigation"
+    >
+      <div class="container">
+        <a class="navbar-brand brand" href="#home" data-nav>
+          <span class="brand-dot" aria-hidden="true"></span>
+          Alaa
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarContent"
+          aria-controls="navbarContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 nav-pills gap-lg-1">
+            <li class="nav-item">
+              <a class="nav-link" href="#home" data-nav>Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about" data-nav>About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education" data-nav>Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills" data-nav>Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience" data-nav>Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services" data-nav>Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects" data-nav>Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#testimonials" data-nav>Testimonials</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link btn-contact" href="#contact" data-nav
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Home / Hero -->
+      <section id="home" class="section hero d-flex align-items-center vh-100">
+        <div class="container">
+          <div class="row align-items-center justify-content-between">
+            <div class="col-lg-7">
+              <div class="hero-card reveal-on-load">
+                <p class="eyebrow mb-2">Welcome to my portfolio</p>
+                <br />
+                <h1 class="display-4 fw-bold mb-2">
+                  Hi, I’m <span class="accent">Alaa</span>
+                </h1>
+                <h2 class="h4 text-secondary-emphasis mb-3">
+                  Front End Developer
+                </h2>
+                <br />
+                <p class="lead text-body-secondary mb-4">
+                  Front-end focused full-stack developer building scalable,
+                  high-performance apps with clean UX.
+                </p>
+                <br />
+                <div class="d-flex flex-wrap gap-2">
+                  <a
+                    href="cv.pdf"
+                    data-nav
+                    download
+                    class="btn btn-accent btn-lg"
+                    >Download CV</a
+                  >
+
+                  <a
+                    class="btn btn-outline-accent btn-lg"
+                    href="#projects"
+                    data-nav
+                    >View Projects</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-5">
+              <div
+                class="hero-visual"
+                data-aos="zoom-in"
+                data-aos-duration="800"
+              >
+                <img
+                  src="./assets/hero-illustration.svg"
+                  class="img-fluid hero-img"
+                  alt="Abstract developer illustration"
+                  loading="eager"
+                />
+                <div class="floating-badge floating-badge-1" aria-hidden="true">
+                  <span class="badge-icon">⚡</span>
+                  <span>Fast UI</span>
+                </div>
+                <div class="floating-badge floating-badge-2" aria-hidden="true">
+                  <span class="badge-icon">✓</span>
+                  <span>Accessible</span>
+                </div>
+                <div class="floating-badge floating-badge-3" aria-hidden="true">
+                  <span class="badge-icon">✦</span>
+                  <span>Modern</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="text-center" data-aos="fade-up">
+            <p class="section-kicker">About</p>
+            <h2 class="section-title">A developer who cares about details</h2>
+          </div>
+
+          <div class="row justify-content-center mt-4">
+            <div class="col-lg-9">
+              <div class="about-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="row g-4 align-items-center">
+                  <div class="col-md-4">
+                    <div class="about-stats">
+                      <div class="stat">
+                        <div class="stat-value">20+</div>
+                        <div class="stat-label">UI sections built</div>
+                      </div>
+                      <div class="stat">
+                        <div class="stat-value">3+</div>
+                        <div class="stat-label">Full-stack projects</div>
+                      </div>
+                      <div class="stat">
+                        <div class="stat-value">25%</div>
+                        <div class="stat-label">Faster load time (impact)</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-8">
+                    <p class="mb-3 text-body-secondary">
+                      I transform ideas into modern, high-performing web
+                      applications with a strong focus on front-end excellence.
+                      <br />
+                      I'm a results-driven Full-Stack Developer specializing in
+                      building scalable and responsive applications using
+                      JavaScript, React, and Next.js.
+                    </p>
+                    <p class="mb-3 text-body-secondary">
+                      I focus on delivering clean, maintainable code while
+                      creating seamless user experiences. <br />
+                      With hands-on experience in API integration and
+                      performance optimization, I’ve successfully improved
+                      loading speeds and enhanced UI/UX for better user
+                      engagement.
+                    </p>
+                    <p class="mb-0 text-body-secondary">
+                      I’m passionate about building efficient, scalable
+                      solutions and continuously refining my skills to stay
+                      aligned with modern web development standards.
+                    </p>
+                    <!-- <div class="mt-4 d-flex flex-wrap gap-2">
+                      <span class="chip">Clean UI</span>
+                      <span class="chip">Mobile-first</span>
+                      <span class="chip">React & Next.js</span>
+                      <span class="chip">REST APIs</span>
+                      <span class="chip">Git & GitHub</span>
+                    </div> -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="section section-alt">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <p class="section-kicker">Education</p>
+          </div>
+
+          <div
+            class="col-lg-12 mt-4 row justify-content-between"
+            data-aos="fade-up"
+            data-aos-delay="70"
+          >
+            <div class="exp-card col-md-12 row justify-content-around">
+              <div class="col-md-1">
+                <img src="assets/hti logo.jpeg" alt="hti logo" class="w-100" />
+              </div>
+              <div class="col-md-11">
+                <div class="d-flex justify-content-between flex-wrap gap-2">
+                  <div>
+                    <h3 class="h5 mb-1">Bachelor in Computer Science</h3>
+                    <div class="text-body-secondary">
+                      Higher Technological Institute
+                    </div>
+                  </div>
+                  <span class="pill">Sep '21 — Jul '25 </span>
+                </div>
+                <ul class="mt-3 mb-0 text-body-secondary">
+                  <li>
+                    <strong>GPA:</strong> 3.42/4 <br />
+                    <strong>Graduation Project: </strong>Excellent Grade
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <p class="section-kicker">Skills</p>
+          </div>
+
+          <div class="row g-4 mt-1">
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="50">
+              <div class="panel">
+                <h3 class="h5 mb-3">Frontend Engineering</h3>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <p class="section-subtitle">
+                    Designing and developing scalable, high-performance web
+                    applications with React.js, focusing on clean architecture,
+                    maintainable code, optimized rendering, and seamless user
+                    experience across devices.
+                  </p>
+                  <span class="skill-badge">
+                    <i
+                      class="fa-brands fa-html5"
+                      style="color: rgb(151, 185, 252)"
+                    ></i>
+                    HTML5</span
+                  >
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-css"
+                      style="color: rgb(99, 230, 190)"
+                    ></i>
+                    CSS3</span
+                  >
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-tailwind-css"
+                      style="color: rgb(177, 151, 252)"
+                    ></i>
+                    Tailwind
+                  </span>
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-js"
+                      style="color: rgb(255, 212, 59)"
+                    ></i>
+                    JavaScript (ES6+)</span
+                  >
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-bootstrap"
+                      style="color: rgb(177, 151, 252)"
+                    ></i>
+                    Bootstrap</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="50">
+              <div class="panel">
+                <h3 class="h5 mb-3">Backend Development</h3>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <p class="section-subtitle">
+                    Building secure and scalable backend services using Node.js
+                    and Express.js, implementing structured architecture
+                    patterns and efficient database integration to ensure
+                    reliability and performance.
+                  </p>
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-react"
+                      style="color: rgb(116, 192, 252)"
+                    ></i>
+                    React</span
+                  >
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-solid fa-diagram-next"
+                      style="color: rgb(91, 154, 135)"
+                    ></i>
+                    Next.js</span
+                  >
+                  <span class="skill-badge">Redux</span>
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-node-js"
+                      style="color: rgb(255, 212, 59)"
+                    ></i>
+                    Node.js</span
+                  >
+                  <span class="skill-badge">Express.js</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="50">
+              <div class="panel">
+                <h3 class="h5 mb-3">Database Systems</h3>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <p class="section-subtitle">
+                    Designing relational database schemas and writing optimized
+                    queries to maintain data integrity, performance efficiency,
+                    and scalable application behavior.Designing RESTful APIs,
+                    implementing authentication and authorization
+                  </p>
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-solid fa-code"
+                      style="color: rgb(116, 192, 252)"
+                    ></i>
+                    SQL Server</span
+                  >
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-mdb"
+                      style="color: rgb(177, 151, 252)"
+                    ></i
+                    >MongoDB</span
+                  >
+                  <span class="skill-badge">Oracle</span>
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-solid fa-database"
+                      style="color: rgb(177, 151, 252)"
+                    ></i>
+                    MySQL</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="50">
+              <div class="panel">
+                <h3 class="h5 mb-3">Computer Science Foundation</h3>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <p class="section-subtitle">
+                    Applying core engineering fundamentals to architect
+                    structured, maintainable, and scalable software systems.
+                    Focusing on clean architecture, maintainable code.
+                  </p>
+                  <span class="skill-badge">
+                    <i
+                      class="fa-solid fa-chart-diagram"
+                      style="color: rgb(45, 102, 148)"
+                    ></i>
+                    Algorithms</span
+                  >
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-42-group"
+                      style="color: rgb(116, 192, 252)"
+                    ></i>
+                    Software Engineering</span
+                  >
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-solid fa-bridge-water"
+                      style="color: rgb(99, 230, 190)"
+                    ></i>
+                    Data Structures</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="50">
+              <div class="panel">
+                <h3 class="h5 mb-3">Development Tools</h3>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <p class="section-subtitle">
+                    Managing version control, API testing, and structured
+                    development workflows to maintain clean, collaborative, and
+                    production-ready codebases.
+                  </p>
+
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-git"
+                      style="color: rgb(116, 192, 252)"
+                    ></i>
+                    Git
+                  </span>
+                  <span class="skill-badge">
+                    <i
+                      class="fa-brands fa-github"
+                      style="color: rgb(177, 151, 252)"
+                    ></i
+                    >GitHub
+                  </span>
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-npm"
+                      style="color: rgb(255, 212, 59)"
+                    ></i>
+                    NPM
+                  </span>
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-solid fa-person"
+                      style="color: rgb(255, 111, 59)"
+                    ></i>
+                    Postman
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="50">
+              <div class="panel">
+                <h3 class="h5 mb-3">Soft Skills</h3>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <p class="section-subtitle">
+                    Applying analytical thinking to break down complex problems,
+                    working effectively in teams, and adapting quickly to new
+                    technologies and changing requirements.
+                  </p>
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-earlybirds"
+                      style="color: rgb(116, 192, 252)"
+                    ></i>
+                    Time Management
+                  </span>
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-solid fa-hand-holding-hand"
+                      style="color: rgb(177, 151, 252)"
+                    ></i>
+                    Teamwork
+                  </span>
+                  <span class="skill-badge"
+                    ><i
+                      class="fa-solid fa-bullhorn"
+                      style="color: rgb(231, 169, 148)"
+                    ></i>
+                    Communication
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+
+      <section id="experience" class="section section-alt">
+        <div class="container px-5">
+          <div class="section-head" data-aos="fade-up">
+            <p class="section-kicker">Experience</p>
+          </div>
+
+          <div class="row g-4 mt-1 px-5">
+            <div class="timeline mt-4" data-aos="fade-up" data-aos-delay="100">
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-card">
+                  <div class="d-flex justify-content-between flex-wrap gap-2">
+                    <div class="row">
+                      <img
+                        src="assets/digi transparent.png"
+                        width="100"
+                        class="col-2"
+                      />
+                      <h3 class="h5 mb-0 col-10 mt-3 ms-0 ps-0">
+                        Full-Stack Developer Intern
+                      </h3>
+                    </div>
+
+                    <span class="timeline-date">Feb '26 — Present</span>
+                  </div>
+                  <p class="text-body-secondary mt-2 mb-2 ps-4">
+                    <strong class="section-kicker">Digilians</strong> <br />
+                    <i>Challenge:</i> Selected for the prestigious Digilians
+                    initiative to enhance ICT technical skills and gain hands-on
+                    experience with modern web development technologies. <br />
+                    <br />
+                    <i> Action:</i> Designed and developed advanced full-stack
+                    applications using Next.js and MongoDB, focusing on
+                    performance optimization, scalability, and clean
+                    architecture while integrating best practices in front-end
+                    and back-end development. <br />
+                    <br />
+                    <i> Result:</i> Successfully delivered 3+ full-stack
+                    projects, significantly improving front-end efficiency,
+                    enhancing user experience, and boosting SEO performance
+                    through optimized rendering and structured code.
+                  </p>
+                  <div class="timeline-tags ps-4">
+                    <span class="tag">React.js</span>
+                    <span class="tag">Next.js</span>
+                    <span class="tag">JavaScript (ES6+)</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">Express.js</span>
+                    <span class="tag">MongoDB</span>
+                    <span class="tag">Git, GitHub</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-card">
+                  <div class="d-flex justify-content-between flex-wrap gap-2">
+                    <div class="row">
+                      <img
+                        src="assets/instant.jpg"
+                        alt=""
+                        width="100"
+                        class="col-2"
+                      />
+                      <h3 class="h5 mb-0 col-10 mt-3 ms-0 ps-0">
+                        Full Stack Web Development
+                      </h3>
+                    </div>
+                    <h3 class="h5 mb-0"></h3>
+                    <span class="timeline-date">Jan 2024</span>
+                  </div>
+                  <p class="text-body-secondary mt-2 mb-2">
+                    <strong class="section-kicker">Instant</strong> <br />
+                    <i>Challenge:</i> Gain hands-on expertise in modern
+                    front-end development and build scalable, high-performance
+                    web applications <br />
+                    <br />
+                    <i> Action:</i> Completed an intensive diploma covering
+                    Modern JavaScript (ES6+), React, and RESTful API
+                    integration, while developing responsive and dynamic web
+                    interfaces<br />
+                    <br />
+                    <i> Result:</i> Built production-ready web applications with
+                    optimized performance, reducing page load time by 20% and
+                    improving overall user experience
+                  </p>
+                  <div class="timeline-tags">
+                    <span class="tag">JavaScript (ES6+)</span>
+                    <span class="tag">React</span>
+                    <span class="tag">REST APIs</span>
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">Tailwind CSS</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-card">
+                  <div class="d-flex justify-content-between flex-wrap gap-2">
+                    <div class="row">
+                      <img
+                        src="assets/route.jpg"
+                        alt=""
+                        width="25"
+                        class="col-2"
+                      />
+                      <h3 class="h5 mb-0 col-10 mt-3 ms-0 ps-0">
+                        Front End Development Program
+                      </h3>
+                    </div>
+
+                    <span class="timeline-date">Aug 2023</span>
+                  </div>
+                  <p class="text-body-secondary mt-2 mb-2">
+                    <strong class="section-kicker"> Route</strong> <br />
+                    <i>Challenge:</i> Build fully responsive and interactive web
+                    interfaces following modern UI/UX standards <br />
+                    <br />
+                    <i> Action:</i> Developed multiple portfolio projects using
+                    a mobile-first approach, mastered HTML5, CSS3, and
+                    JavaScript to create dynamic user experiences, and utilized
+                    Git & GitHub for version control and collaboration<br />
+                    <br />
+                    <i> Result:</i>Delivered highly responsive, cross-device
+                    compatible applications with clean code structure and
+                    improved development workflow using version control.
+                  </p>
+                  <div class="timeline-tags">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">Bootstrap </span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Git & GitHub</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <p class="section-kicker">Services</p>
+            <h2 class="section-title">How I can help you</h2>
+            <p class="section-subtitle">
+              Clean, modern UI work tailored for your product—focused on
+              responsiveness, performance, and clarity.
+            </p>
+          </div>
+
+          <div class="row g-4 mt-1">
+            <div
+              class="col-md-6 col-lg-4"
+              data-aos="fade-up"
+              data-aos-delay="60"
+            >
+              <div class="service-card h-100">
+                <div class="service-icon" aria-hidden="true">🎨</div>
+                <h3 class="h5">Web Design</h3>
+                <p class="text-body-secondary mb-0">
+                  Clean and modern UI design with good spacing and user-friendly
+                  layouts.
+                </p>
+                <br>
+                  <span class="skill-badge">
+                    <i
+                      class="fa-brands fa-html5"
+                      style="color: rgb(151, 185, 252)"
+                    ></i>
+                    HTML5</span
+                  >
+
+                   <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-js"
+                      style="color: rgb(255, 212, 59)"
+                    ></i>
+                    JavaScript</span
+                  >
+                 
+                
+              </div>
+            </div>
+            <div
+              class="col-md-6 col-lg-4"
+              data-aos="fade-up"
+              data-aos-delay="120"
+            >
+              <div class="service-card h-100">
+                <div class="service-icon" aria-hidden="true">💻</div>
+                <h3 class="h5">Frontend Development</h3>
+                <p class="text-body-secondary mb-0">
+                  Building responsive websites using HTML, CSS, JavaScript,
+                  React and Bootstrap.
+                </p>
+                
+                <br>
+                   <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-react"
+                      style="color: rgb(116, 192, 252)"
+                    ></i>
+                    React</span
+                  >
+
+                 <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-mdb"
+                      style="color: rgb(177, 151, 252)"
+                    ></i
+                    >MongoDB</span
+                  >
+                  
+                  
+              </div>
+              
+            </div>
+            <div
+              class="col-md-6 col-lg-4"
+              data-aos="fade-up"
+              data-aos-delay="180"
+            >
+              <div class="service-card h-100">
+                <div class="service-icon" aria-hidden="true">📱</div>
+                <h3 class="h5">Responsive Design</h3>
+                <p class="text-body-secondary mb-0">
+                  Making websites work perfectly on all devices (mobile, tablet,
+                  desktop).
+                </p>
+                <br>
+                <span class="skill-badge"
+                    ><i
+                      class="fa-brands fa-bootstrap"
+                      style="color: rgb(177, 151, 252)"
+                    ></i>
+                    Bootstrap</span
+                  >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section section-alt">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <p class="section-kicker">Projects</p>
+            <h2 class="section-title">Selected work</h2>
+          </div>
+
+          <div class="row g-4 mt-1">
+            <div
+              class="col-md-6 col-lg-4"
+              data-aos="fade-up"
+              data-aos-delay="60"
+            >
+              <div class="project-card card h-100">
+                <img
+                  src="./assets/To-Do.png"
+                  class="card-img-top"
+                  alt="UI dashboard preview"
+                  loading="lazy"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 card-title text-white">To-Do List App</h3>
+                  <p class="card-text text-body-secondary">
+                    Challenge: Create a simple, user-friendly application for
+                    managing daily tasks efficiently. <br />
+                    <br />
+                    Action: Developed an interactive To-Do List app with
+                    features to add, delete, and organize tasks, using a clean
+                    UI and responsive design principles. <br />
+                    <br />
+                    Result: Delivered a smooth and intuitive user experience
+                    with efficient task management and full responsiveness
+                    across devices.
+                  </p>
+                  <div class="timeline-tags ps-4 mt-5">
+                    <span class="tag">React.js</span>
+                    <span class="tag">Next.js</span>
+                    <span class="tag">JavaScript (ES6+)</span>
+                  </div>
+                  <div class="mt-auto d-flex gap-2 ">
+                    <a
+                      class="btn btn-sm btn-accent"
+                      href="https://lucent-sfogliatella-3e3dd8.netlify.app/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Live</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="col-md-6 col-lg-4"
+              data-aos="fade-up"
+              data-aos-delay="120"
+            >
+              <div class="project-card card h-100">
+                <img
+                  src="./assets/news.png"
+                  class="card-img-top"
+                  alt="Landing page preview"
+                  loading="lazy"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 card-title text-white">NewsHub</h3>
+                  <p class="card-text text-body-secondary">
+                    Challenge: Build a dynamic, all-in-one platform to display
+                    real-time sports data alongside additional live information
+                    sources. <br />
+                    <br />
+                    Action: Developed an interactive dashboard integrating live
+                    sports news, scores, league standings, and player
+                    statistics, combined with real-time weather and currency
+                    exchange widgets, focusing on data-driven content and
+                    responsive design. <br />
+                    <br />
+                    Result: Delivered a comprehensive and seamless user
+                    experience with real-time updates, high responsiveness, and
+                    efficient data visualization across devices.
+                  </p>
+                  <div class="timeline-tags ps-4">
+                    <span class="tag">React.js</span>
+                    <span class="tag">Next.js</span>
+                    <span class="tag">JavaScript (ES6+)</span>
+                  </div>
+                  <div class="mt-auto d-flex gap-2">
+                    <a
+                      class="btn btn-sm btn-accent"
+                      href="https://singular-licorice-171f59.netlify.app/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Live</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="col-md-6 col-lg-4"
+              data-aos="fade-up"
+              data-aos-delay="180"
+            >
+              <div class="project-card card h-100">
+                <img
+                  src="./assets/bookmark.png"
+                  class="card-img-top"
+                  alt="Portfolio website preview"
+                  loading="lazy"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 card-title text-white">Bookmarker</h3>
+                  <p class="card-text text-body-secondary">
+                    Challenge: Create a simple and efficient way for users to
+                    save, organize, and revisit their favorite websites. <br /><br />   Action:
+                    Developed a minimalist, browser-based application allowing
+                    users to store links with custom names, utilizing Local
+                    Storage for persistent data across sessions. <br /><br /> Result:
+                    Delivered a lightweight and user-friendly tool with seamless
+                    data retention, enabling quick access and organized
+                    management of saved websites
+                  </p>
+                  <div class="timeline-tags ps-4 mt-1">
+                    <span class="tag">React.js</span>
+                    <span class="tag">Next.js</span>
+                    <span class="tag">JavaScript (ES6+)</span>
+                  </div>
+                  <div class="mt-auto d-flex gap-2">
+                    <a
+                      class="btn btn-sm btn-accent"
+                      href="https://melodic-dragon-a1f634.netlify.app/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Live</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="testimonials" class="section">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <p class="section-kicker">Testimonials</p>
+            <h2 class="section-title">What clients say</h2>
+            <p class="section-subtitle">
+              Feedback from people I worked with on UI delivery and responsive
+              design.
+            </p>
+          </div>
+
+          <div
+            id="testimonialCarousel"
+            class="carousel slide mt-4"
+            data-bs-ride="carousel"
+            data-bs-interval="5500"
+            data-aos="fade-up"
+            data-aos-delay="120"
+          >
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Slide 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="1"
+                aria-label="Slide 2"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="2"
+                aria-label="Slide 3"
+              ></button>
+            </div>
+
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="testimonial-card">
+                  <p class="quote">
+                    “Alaa delivered a clean, modern UI exactly as requested. The
+                    site looks professional on all devices, and the details feel
+                    polished.”
+                  </p>
+                  <div class="d-flex align-items-center gap-3 mt-3">
+                    <div class="avatar" aria-hidden="true">AM</div>
+                    <div>
+                      <div class="fw-semibold">Ahmed Mansour</div>
+                      <div class="text-body-secondary small">
+                        Product Owner, Startup Team
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="testimonial-card">
+                  <p class="quote">
+                    “Great communication and fast iterations. The responsive
+                    behavior and smooth scrolling made our landing page feel
+                    premium.”
+                  </p>
+                  <div class="d-flex align-items-center gap-3 mt-3">
+                    <div class="avatar" aria-hidden="true">NS</div>
+                    <div>
+                      <div class="fw-semibold">Nour Salah</div>
+                      <div class="text-body-secondary small">
+                        Marketing Lead, E-commerce Brand
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="testimonial-card">
+                  <p class="quote">
+                    “The UI is clean and consistent, and everything works
+                    smoothly. We especially loved the animations and the
+                    attention to spacing.”
+                  </p>
+                  <div class="d-flex align-items-center gap-3 mt-3">
+                    <div class="avatar" aria-hidden="true">LH</div>
+                    <div>
+                      <div class="fw-semibold">Laila Hassan</div>
+                      <div class="text-body-secondary small">
+                        Founder, Creative Studio
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section section-alt">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <p class="section-kicker">Contact</p>
+            <h2 class="section-title">Let’s build something great</h2>
+            <p class="section-subtitle">
+              If you have a project idea, a redesign, or need help polishing a
+              UI, I’d love to hear from you.
+            </p>
+          </div>
+
+          <div class="row g-4 mt-1">
+            <div class="col-lg-7" data-aos="fade-up" data-aos-delay="80">
+              <div class="panel h-100">
+                <h3 class="h5 mb-3">Message me</h3>
+                <p class="text-body-secondary mb-4">
+                  Email is the fastest way to reach me. I usually respond within
+                  24–48 hours.
+                </p>
+
+                <div class="contact-grid">
+                  <div class="contact-item">
+                    <div class="contact-label">Email</div>
+                    <a
+                      class="contact-value"
+                      href="mailto:alaaalsayed159@gmail.com"
+                      >alaaalsayed159@gmail.com</a
+                    >
+                  </div>
+                  <div class="contact-item">
+                    <div class="contact-label">Location</div>
+                    <div class="contact-value">Cairo, Egypt</div>
+                  </div>
+                  <div class="contact-item">
+                    <div class="contact-label">Working style</div>
+                    <div class="contact-value">
+                      Remote-friendly • Clear updates
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-4 d-flex flex-wrap gap-2">
+                  <a
+                    class="btn btn-accent"
+                    href="mailto:alaaalsayed159@gmail.com?subject=Portfolio%20Inquiry"
+                    >Email Me</a
+                  >
+                  <a class="btn btn-outline-accent" href="#home" data-nav
+                    >Back to top</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-5" data-aos="fade-up" data-aos-delay="140">
+              <div class="panel h-100">
+                <h3 class="h5 mb-3">Quick info</h3>
+                <div class="info-list">
+                  <div class="info-row">
+                    <span class="info-key">Role</span>
+                    <span class="info-value">Front End Developer</span>
+                  </div>
+                  <div class="info-row">
+                    <span class="info-key">Specialty</span>
+                    <span class="info-value"
+                      >React • Next.js • UI Performance</span
+                    >
+                  </div>
+                  <div class="info-row">
+                    <span class="info-key">Stack</span>
+                    <span class="info-value"
+                      >React • Next.js • JavaScript • Bootstrap • Git</span
+                    >
+                  </div>
+                  <div class="info-row">
+                    <span class="info-key">Timezone</span>
+                    <span class="info-value">EET (UTC+2)</span>
+                  </div>
+                </div>
+
+                <div class="divider my-4"></div>
+                <p class="text-body-secondary mb-0">
+                  Prefer a quick start? Send your design (Figma), reference
+                  site, or content outline, and I’ll propose a clean UI
+                  structure and a timeline.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div
+          class="d-flex flex-wrap justify-content-center align-items-center gap-2"
+        >
+          <div class="text-body-secondary small">
+            © <span id="year"></span> Alaa Nabih. All rights reserved.
+          </div>
+          <div class="small text-body-secondary">
+            Built with Bootstrap, AOS, and vanilla JavaScript.
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button id="toTop" class="to-top" type="button" aria-label="Scroll to top">
+      <span aria-hidden="true">↑</span>
+    </button>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
